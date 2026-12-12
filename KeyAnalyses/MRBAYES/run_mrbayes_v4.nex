@@ -1,0 +1,13 @@
+execute All_Cat1_and_Cv1_hAT-Tip100.nex;
+execute ML_start_tree.nex;
+begin mrbayes;
+    set autoclose=yes nowarn=yes beagleprecision=double;
+    outgroup EMBOSS0001_Cv1-Cat1_hAT-Tip100_Consensus;
+    lset nst=6 rates=invgamma;
+    prset statefreqpr=dirichlet(1,1,1,1) brlenspr=unconstrained:gammadir(1,0.0175,1,1);
+    mcmcp ngen=10000000 nruns=6 nchains=4 temp=0.05 nswaps=2 samplefreq=1000 printfreq=5000
+          diagnfreq=5000 relburnin=yes burninfrac=0.25 starttree=current nperts=5
+          filename=All_Cat1_and_Cv1_hAT-Tip100_MrBayes_v4;
+    startvals tau=mltree V=mltree;
+    mcmc; sump; sumt;
+end;

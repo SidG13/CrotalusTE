@@ -1,0 +1,12 @@
+Fig4A: Barplots of presence/occupancy at re-wired TFBSs; made using R
+Fig4BD: Visualizations of SIM mapping of re-wired TFBSs (21 individual TFBSs, 11 grouped TFBSs), un-wired TFBSs (13 observed and 13 null model sites), ancestral state reconstruction of 30 pre-wired sites; made using R
+Fig4C: Linear correlations between occupancy at re-wired sites and gene expression; made using R
+Fig4E: 
+
+These scripts use the following files found on Zenodo:
+	PrePioneer_1000_Bootstrap_ORs.txt
+	AncRec_Prewired_30_TFBSs_rootASR_simmap_MrBayes_200trees_x10reps_per_map.txt
+	AncRec_Rewiring_11_TFs_MrBayes_200trees_x10reps_results_df.txt
+	AncRec_Rewiring_21_TFBSs_MrBayes_200trees_x10reps_results_df.txt
+	AncRec_Unwiring_13_TFBSs_3group_lossrate_BLcorrected_MrBayes_200trees_x10reps_results_df.txt
+	AncRec_Unwiring_13_TFBSs_3group_NEUTRALNULL_lossrate_BLcorrected_MrBayes_200trees_x10reps_results_df.txt
