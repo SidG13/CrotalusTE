@@ -1,4 +1,4 @@
-## Corresponding section: "All three inferred trajectories jointly explain the regulatory outcomes of TEs" ##
+## Corresponding section: "Nested logistic regression modelling using wiring feature sets" ##
 ## PRU models + bootstrapped odds ratios (run on Wendy)
 
 library(tidyverse)
