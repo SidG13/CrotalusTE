@@ -1,4 +1,4 @@
-### Corresponding section: "All three inferred trajectories jointly explain the regulatory outcomes of TEs" ###
+### Corresponding section: "Nested logistic regression modelling using wiring feature sets" ###
 #### Extended Data Fig. 10 (revised): P+R+U decision boundary + in-sample vs leave-one-out performance ####
 ## P+R+U phyloglm model: in-sample vs leave-one-out performance, decision boundary (PCA) and ROC
 
